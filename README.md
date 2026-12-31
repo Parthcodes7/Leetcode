@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0496-next-greater-element-i](https://github.com/Parthcodes7/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Parthcodes7/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Parthcodes7/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/Parthcodes7/Leetcode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Parthcodes7/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/Parthcodes7/Leetcode/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/Parthcodes7/Leetcode/tree/master/0682-baseball-game) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0152-maximum-product-subarray](https://github.com/Parthcodes7/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Parthcodes7/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/Parthcodes7/Leetcode/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/Parthcodes7/Leetcode/tree/master/0542-01-matrix) |
 | [0907-sum-of-subarray-minimums](https://github.com/Parthcodes7/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
 ## String
 |  |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0085-maximal-rectangle](https://github.com/Parthcodes7/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Parthcodes7/Leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Parthcodes7/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/Parthcodes7/Leetcode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Parthcodes7/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Parthcodes7/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1901-find-a-peak-element-ii](https://github.com/Parthcodes7/Leetcode/tree/master/1901-find-a-peak-element-ii) |
@@ -524,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0104-maximum-depth-of-binary-tree](https://github.com/Parthcodes7/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Parthcodes7/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Parthcodes7/Leetcode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Parthcodes7/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Parthcodes7/Leetcode/tree/master/0547-number-of-provinces) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Parthcodes7/Leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Parthcodes7/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
